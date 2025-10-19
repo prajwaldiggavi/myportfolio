@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Google Tag Manager -->
+  <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+  new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+  j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+  'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+  })(window,document,'script','dataLayer','GTM-PGZH8HT');</script>
+  <!-- End Google Tag Manager -->
+
+  <!-- Materialize - Compiled and minified CSS-->
+  <link rel="stylesheet" href="//cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/css/materialize.min.css" />
+  <!-- Font Awesome Icon - CSS-->
+  <link rel="stylesheet" href="//maxcdn.bootstrapcdn.com/font-awesome/4.3.0/css/font-awesome.min.css" />
+  <!-- Custom Styles-->
+  <link rel="stylesheet" href="/assets/css/style.css" />
+  <title>Prajwal Diggavi | Backend Developer</title>
+
+  <!-- Global site tag (gtag.js) - Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=UA-126939217-2"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'UA-126939217-2');
+  </script>
+
+  <!-- Open Graph-->
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Prajwal Diggavi | Backend Developer" />
+  <meta property="og:description" content="Backend Developer" />
+  <meta property="og:url" content="https://prajwaldiggavi.github.io/" />
+  <meta property="og:site_name" content="Prajwal Diggavi | Backend Developer" />
+  <meta property="article:publisher" content="https://prajwaldiggavi.github.io/" />
+  <meta property="og:image" content="https://prajwaldiggavi.github.io/examples/preview.JPG" />
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:site" content="@prajwald49" />
+  <meta name="twitter:title" content="Coder | Backend Developer | Machine Learning Enthusiast" />
+  <meta name="twitter:description" content="Backend Developer" />
+  <meta name="twitter:url" content="https://twitter.com/prajwald49" />
+  <meta name="author" content="Prajwal Diggavi" />
+  <meta name="description" content="Self-driven, quick starter, passionate programmer with expertise in backend development and machine learning." />
+  <link rel="apple-touch-icon" sizes="57x57" href="/assets/img/favicon/apple-icon-57x57.png" />
+  <link rel="apple-touch-icon" sizes="60x60" href="/assets/img/favicon/apple-icon-60x60.png" />
+  <link rel="apple-touch-icon" sizes="72x72" href="/assets/img/favicon/apple-icon-72x72.png" />
+  <link rel="apple-touch-icon" sizes="76x76" href="/assets/img/favicon/apple-icon-76x76.png" />
+  <link rel="apple-touch-icon" sizes="114x114" href="/assets/img/favicon/apple-icon-114x114.png" />
+  <link rel="apple-touch-icon" sizes="120x120" href="/assets/img/favicon/apple-icon-120x120.png" />
+  <link rel="apple-touch-icon" sizes="144x144" href="/assets/img/favicon/apple-icon-144x144.png" />
+  <link rel="apple-touch-icon" sizes="152x152" href="/assets/img/favicon/apple-icon-152x152.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/favicon/apple-icon-180x180.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/favicon/android-icon-192x192.png" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="/assets/img/favicon/favicon-96x96.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon/favicon-16x16.png" />
+  <link rel="manifest" href="/assets/img/favicon/manifest.json" />
+  <meta name="msapplication-TileColor" content="#ffffff" />
+  <meta name="msapplication-TileImage" content="/assets/img/favicon/ms-icon-144x144.png" />
+  <meta name="theme-color" content="#ffffff" />
+  <meta name="robots" content="index, follow" />
+  <!-- Google Site Verification for indexing -->
+  <meta name="google-site-verification" content="_qxK8tePiU2fhnwlwnJ7pkDFnj1k2EiKq_cYGy1Cb84" />
+
+  <!-- <CHANGE> Added custom mobile styles for profile picture visibility -->
+  <style>
+    /* Mobile profile picture in header */
+    .mobile-profile-pic {
+      display: none;
+      width: 50px;
+      height: 50px;
+      border-radius: 50%;
+      margin-right: 10px;
+      object-fit: cover;
+    }
+
+    @media (max-width: 992px) {
+      .mobile-profile-pic {
+        display: inline-block;
+      }
+    }
+
+    /* Improve mobile nav header */
+    .name-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    /* Better mobile nav spacing */
+    .hide-on-large.only {
+      padding: 0 !important;
+    }
+
+    .hide-on-large.only .name-title {
+      padding: 10px 15px;
+    }
+
+    /* Mobile side nav improvements */
+    #slide-out {
+      padding-top: 15px;
+    }
+
+    #slide-out .mobile-profile-section {
+      text-align: center;
+      padding: 15px 0;
+      border-bottom: 1px solid #e0e0e0;
+      margin-bottom: 10px;
+    }
+
+    #slide-out .mobile-profile-section img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    #slide-out .mobile-profile-section h5 {
+      margin: 5px 0;
+      font-size: 16px;
+      font-weight: 600;
+    }
+
+    #slide-out .mobile-profile-section p {
+      margin: 0;
+      font-size: 12px;
+      color: #666;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-PGZH8HT"
+  height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  
+  <!-- Navigation Menu-->
+  <!-- Nav class 1 - Desktop -->
+  <nav class="hide-on-small-only">
+    <ul class="side-nav fixed section table-of-contents">
+      <li class="logo">
+        <a id="logo-container" aria-label="Navigate to the beginning of the page" href="#intro"
+          class="brand-logo grey-blue-text">
+          <img src="assets\img\prajwal.jpg" class="circle img-responsive profile-pic" alt="avatar">
+        </a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the About section" href="#about" class="waves-effect waves-dark teal-text"><i
+            class="mdi-social-person small"></i><span>About</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Experience section" href="#experience"
+          class="waves-effect waves-dark teal-text"><i
+            class="mdi-action-trending-up small"></i><span>Experience</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Projects section" href="#projects" class="waves-effect waves-dark teal-text"><i
+            class="mdi-av-my-library-books small"></i><span>Projects</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Skills section" href="#skills" class="waves-effect waves-dark teal-text"><i
+            class="mdi-action-assessment small"></i><span>Skills</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Education section" href="#education" class="waves-effect waves-dark teal-text"><i
+            class="mdi-social-school small"></i><span>Education</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Certifications and Achievements section" href="#certifications" class="waves-effect waves-dark teal-text"><i
+            class="mdi-action-star-rate small"></i><span>Certifications</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Contact section" href="#contact" class="waves-effect waves-dark teal-text"><i
+            class="mdi-content-mail small"></i><span>Contact</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Open Prajwal's resume in a new tab" href="https://drive.google.com/file/d/1IQudWagwPK_KoENwSJxCB0q64N1iposh/view?usp=sharing" target="_blank"
+          class="waves-effect waves-dark teal-text"><i class="mdi-file-folder-open small"></i><span>Resume</span></a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Nav class 2 - Mobile Header -->
+  <nav class="hide-on-large only trigger z-depth-1">
+    <a aria-label="Toggle visibility of the mobile navbar" href="#" data-activates="slide-out"
+      class="button-collapse"><i class="mdi-navigation-menu"></i></a>
+    <div class="name-title">
+      <!-- <CHANGE> Added profile picture to mobile header -->
+      <img src="assets\img\prajwal.jpg" class="mobile-profile-pic" alt="avatar">
+      <div>
+        <a id="name" aria-label="Navigate to the beginning of the page" href="#" class="teal-text">Prajwal Diggavi</a><span class="black-text">Backend Developer</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Nav class 3 - Mobile Side Menu -->
+  <nav class="hide-on-large only">
+    <ul id="slide-out" class="side-nav">
+      <!-- <CHANGE> Added profile section to mobile side nav -->
+      <li class="mobile-profile-section">
+        <img src="assets\img\prajwal.jpg" alt="avatar">
+        <h5 class="teal-text">Prajwal Diggavi</h5>
+        <p>Backend Developer</p>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the About section" href="#about" class="waves-effect waves-dark teal-text"><i
+            class="mdi-social-person small"></i><span>About</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Experience section" href="#experience"
+          class="waves-effect waves-dark teal-text"><i
+            class="mdi-action-trending-up small"></i><span>Experience</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Projects section" href="#projects" class="waves-effect waves-dark teal-text"><i
+            class="mdi-av-my-library-books small"></i><span>Projects</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Skills section" href="#skills" class="waves-effect waves-dark teal-text"><i
+            class="mdi-action-assessment small"></i><span>Skills</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Education section" href="#education" class="waves-effect waves-dark teal-text"><i
+            class="mdi-social-school small"></i><span>Education</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Certifications and Achievements section" href="#certifications" class="waves-effect waves-dark teal-text"><i
+            class="mdi-action-star-rate small"></i><span>Certifications</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Navigate to the Contact section" href="#contact" class="waves-effect waves-dark teal-text"><i
+            class="mdi-content-mail small"></i><span>Contact</span></a>
+      </li>
+      <li class="bold">
+        <a aria-label="Open Prajwal's resume in a new tab"
+          href="https://prajwaldiggavi.github.io/assets/resume/Prajwal_Diggavi_Resume.pdf" target="_blank"
+          class="waves-effect waves-dark teal-text"><i class="mdi-file-folder-open small"></i><span>Resume</span></a>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- ... existing code ... -->
+  <main>
+    <!-- First Section: Heading lines and image -->
+    <section id="intro" class="section scrollspy full-height">
+      <div class="overlay"></div>
+      <div class="container">
+        <div class="col-md-9">
+          <div class="content section-padding valign" style="margin-left: 10%; margin-top: 50px;">
+            <div class="caption">
+              <h2>Hi, I'm <span class="teal">Prajwal Diggavi.</span></h2>
+              <h5 style="color:#fff">A <span class="typing" style="font-weight: 300; color:#004d40"></span></h5>
+              <h5>Self-driven, quick starter, passionate programmer with a curious mind who enjoys solving complex and challenging real-world problems.</h5>
+            </div>
+            <div class="social">
+              <a href="http://linkedin.com/in/prajwald49" target="_blank">
+                <button class="icon-btn linkedin">
+                  <i class="fa fa-linkedin"></i>
+                </button>
+              </a>
+              <a href="https://github.com/prajwaldiggavi/" target="_blank">
+                <button class="icon-btn github">
+                  <i class="fa fa-github"></i>
+                </button>
+              </a>
+            </div>
+            <div class='buttons'>
+              <a href="#about" class="readme">Read More</a>
+              <a href="#contact" class="contactme">Contact Me</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Second Section: About -->
+    <section id="about" class="section scrollspy">
+      <h3 class="page-title white-text teal">About</h3>
+      <div class="container flow-text">
+        <p>
+          I am a motivated Information Science Engineering student at BLDE Engineering College, Vijayapura. Passionate about backend development and machine learning, I thrive on solving complex problems with innovative solutions. My experience spans Java, Python, Node.js, MySQL, and modern frameworks like Flask and Express.
+        </p>
+        <p>
+          <ul>
+            <li><b>Languages:</b> Java, Python, C (Basics), SQL</li>
+            <li><b>Web Development:</b> Node.js, Flask, JDBC</li>
+            <li><b>Databases:</b> MySQL, File-based Storage</li>
+            <li><b>Networking:</b> OSI Model, TCP/IP</li>
+            <li><b>Other Skills:</b> Debugging, Problem Solving, Analytical Thinking</li>
+          </ul>
+        </p>
+        <p>
+          I am a self-driven, quick starter with a curious mind, eager to contribute to innovative backend development projects that drive real-world impact.
+        </p>
+      </div>
+    </section>
+
+    <!-- Third Section: Experience -->
+    <section id="experience" class="section scrollspy">
+      <h3 class="page-title white-text teal">Experience</h3>
+      <div class="container">
+        <div class="card">
+          <div class="card-content">
+            <div class="row">
+              <div class="col s12 m2">
+                <a href="https://www.cognifytechnology.com/" target="_blank"><img alt="Cognify Technology logo"
+                    src="https://d8it4huxumps7.cloudfront.net/images/partners/new_organisation_image-CRv99ig3tA1640311402yqTm7QQ5hG.png?d=120x120" class="responsive-img center-block" /></a>
+              </div>
+              <div class="col s12 m10">
+                <p>
+                  <span class="card-title"><a href="https://www.cognifytechnology.com/" target="_blank"
+                      class="teal-text hoverline">Cognify Technology</a></span>
+                </p>
+              </div>
+            </div>
+            <div class="role brown-text text-darken-2">WEB Developer Intern</div>
+            <ul>
+              <li>Developed Responsive fullstack project of the employee System.</li>
+              
+              <li>Debugged and optimized server-side code, reducing bugs by 15%.</li>
+              <li>Collaborated in Agile sprints, using Git for version control and designing efficient database schemas.</li>
+              <li><b>Tools:</b> Node.js, Express, MySQL, Git</li>
+            </ul>
+          </div>
+          <div class="card-action">
+            <span>Summer 2024 | India</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fourth Section: Projects -->
+    <section id="projects" class="section scrollspy">
+      <h3 class="page-title white-text teal">Projects</h3>
+      <div class="container">
+        <div class="row">
+          <div class="col s12 m6 l4">
+            <div class="card medium">
+              <div class="card-image waves-effect waves-block waves-light">
+                <img alt="grape disease detection" src="assets\img\Screenshot 2025-10-18 224222.png" style="height: 100%; width: 100%" class="activator" />
+              </div>
+              <div class="card-content">
+                <span class="card-title activator teal-text hoverline">Multimodal Grape Disease Detection<i
+                    class="mdi-navigation-more-vert right"></i></span>
+                <p>A CNN-based web app for classifying grape leaf diseases.</p>
+              </div>
+              <div class="card-reveal">
+                <span class="card-title grey-text"><small>Accomplishments</small><i
+                    class="mdi-navigation-close right"></i></span>
+                <ul>
+                  <li><b>Tools:</b> Python, TensorFlow, CNN, Flask</li>
+                  <li>Built CNN model to classify grape leaf diseases from drone images.</li>
+                  <li>Developed backend with Flask for real-time data processing and API integration.</li>
+                  <li>Integrated soil sensor data (moisture, pH) to improve prediction accuracy.</li>
+                  <li>Achieved over 90% prediction accuracy, assisting farmers in timely disease management.</li>
+                </ul>
+                <div class="card-action">
+                  <a aria-label="Visit the GitHub repo for project" href="https://github.com/prajwaldiggavi/grape-disease-detection"
+                    target="_blank" data-position="top" data-tooltip="View Source"
+                    class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i
+                      class="fa fa-github"></i></a>
+                  <a aria-label="View project demo" href="https://prajwaldiggavi.github.io/demo/grape-disease-detection"
+                    target="_blank" data-position="top" data-tooltip="View Demo"
+                    class="btn-floating btn-large waves-effect waves-light teal tooltipped"><i
+                      class="fa fa-eye"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col s12 m6 l4">
+            <div class="card medium">
+              <div class="card-image waves-effect waves-block waves-light">
+                <img alt="university management system" src="assets\img\Screenshot 2025-02-04 222628.png" style="height: 100%; width: 100%" class="activator" />
+              </div>
+              <div class="card-content">
+                <span class="card-title activator teal-text hoverline">University Management System<i
+                    class="mdi-navigation-more-vert right"></i></span>
+                <p>A desktop-based academic management system.</p>
+              </div>
+              <div class="card-reveal">
+                <span class="card-title grey-text"><small>Accomplishments</small><i
+                    class="mdi-navigation-close right"></i></span>
+                <ul>
+                  <li><b>Tools:</b> HTML,CSS,JS,NODEJS, JDBC, MySQL</li>
+                  <li>Developed a Univaersity Management System  with MySQL.</li>
+                  <li>Implemented modules for student records, teacher details, fee payments, and result analysis.</li>
+                  <li>Integrated authentication and data management features for efficient academic operations.</li>
+                </ul>
+                <div class="card-action">
+                  <a aria-label="Visit the GitHub repo for project" href="https://github.com/prajwaldiggavi/university-management-system"
+                    target="_blank" data-position="top" data-tooltip="View Source"
+                    class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i
+                      class="fa fa-github"></i></a>
+                  <a aria-label="View project demo" href="https://bl-de.vercel.app/"
+                    target="_blank" data-position="top" data-tooltip="View Demo"
+                    class="btn-floating btn-large waves-effect waves-light teal tooltipped"><i
+                      class="fa fa-eye"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="col s12 m6 l4">
+            <div class="card medium">
+              <div class="card-image waves-effect waves-block waves-light">
+                <img alt="banking system" src="https://www.codewithfaraz.com/img/create-bank-management-system-in-c-programming.webp" style="height: 100%; width: 100%" class="activator" />
+              </div>
+              <div class="card-content">
+                <span class="card-title activator teal-text hoverline">Command-Line Banking System<i
+                    class="mdi-navigation-more-vert right"></i></span>
+                <p>A file-based banking system developed in C.</p>
+              </div>
+              <div class="card-reveal">
+                <span class="card-title grey-text"><small>Accomplishments</small><i
+                    class="mdi-navigation-close right"></i></span>
+                <ul>
+                  <li><b>Tools:</b> C Programming</li>
+                  <li>Developed file-based banking system for deposits, withdrawals, and balance inquiries.</li>
+                  <li>Implemented account management features including creation, deletion, and transaction history tracking.</li>
+                  <li>Ensured secure persistence of data across sessions.</li>
+                </ul>
+                <div class="card-action">
+                  <a aria-label="Visit the GitHub repo for project" href="https://github.com/prajwaldiggavi/banking-system"
+                    target="_blank" data-position="top" data-tooltip="View Source"
+                    class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i
+                      class="fa fa-github"></i></a>
+                  <a aria-label="View project demo" href="https://prajwaldiggavi.github.io/demo/banking-system"
+                    target="_blank" data-position="top" data-tooltip="View Demo"
+                    class="btn-floating btn-large waves-effect waves-light teal tooltipped"><i
+                      class="fa fa-eye"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fifth Section: Skills -->
+    <section id="skills" class="section scrollspy">
+      <h3 class="page-title white-text teal">Skills</h3>
+      <div class="container">
+        <!-- Languages and Databases -->
+        <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light">Languages and Databases</h4>
+            <div class="row text-center">
+              <div class="col s4 m2">
+                <img alt="" src="/assets/img/python-logo-1-300x300.jpg" class="responsive-img" />Python
+              </div>
+              <div class="col s4 m2">
+                <img alt="" src="assets\img\download (1).png" class="responsive-img" />Java
+              </div>
+              <div class="col s4 m2">
+                <img alt="" src="assets\img\download.png" class="responsive-img" />C
+              </div>
+              <div class="col s4 m2">
+                <img alt="" src="assets\img\images.png" class="responsive-img" />HTML
+              </div>
+              <div class="col s4 m2">
+                <img alt="" src="/assets/img/mysql-logo-1-300x300.jpg" class="responsive-img" />MySQL
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light">Libraries</h4>
+            <div class="row text-center">
+              <div class="col s4 m2">
+                <img alt="" src="/assets/img/numpy-logo-1-500x500.jpg" class="responsive-img" />NumPy
+              </div>
+              <div class="col s4 m2">
+                <img alt="" src="/assets/img/pandas-logo-2-500x500.jpg" class="responsive-img" />Pandas
+              </div>
+              <div class="col s4 m2">
+                <img alt="" src="/assets/img/opencv-logo-1-500x500.jpg" class="responsive-img" />OpenCV
+              </div>
+              <div class="col s4 m2">
+                <img alt="" src="/assets/img/sk-learn-logo-1-500x500.jpg" class="responsive-img" />scikit-learn
+              </div>
+              <div class="col s4 m2">
+                <img alt="" src="assets\img\s.png" class="responsive-img" />TensorFlow
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Frameworks -->
+        <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light">Frameworks</h4>
+            <div class="row text-center">
+              <div class="col s4 m2">
+                <img alt="" src="/assets/img/flask-logo.png" class="responsive-img" />Flask
+              </div>
+              <div class="col s4 m2">
+                <img alt="" src="/assets/img/bootstrap.png" class="responsive-img" />Bootstrap
+              </div>
+              <div class="col s4 m2">
+                <img alt="" src="assets\img\download (2).png" class="responsive-img" />Node.js
+              </div>
+              <div class="col s4 m2">
+                <img alt="" src="assets\img\download (1).jpg" class="responsive-img" />Java Swing
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Other -->
+        <div class="card">
+          <div class="card-content">
+            <h4 class="brown-text light">Other</h4>
+            <div class="row text-center">
+              <div class="col s4 m2">
+                <img alt="" src="/assets/img/git.png" class="responsive-img" />Git
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sixth Section: Education -->
+    <section id="education" class="section scrollspy">
+      <h3 class="page-title white-text teal">Education</h3>
+      <div class="container">
+        <div class="row">
+          <div class="col s12 m6 l6">
+            <div class="card">
+              <div class="card-content">
+                <p>
+                  <span class="card-title"><a href="https://bldeacet.ac.in/" target="_blank" class="teal-text hoverline">BLDE Engineering College</a></span>
+                </p>
+                <p class="brown-text">Vijayapura, India</p>
+                <p>
+                  <b>Degree: </b>Bachelor of Engineering in Information Science & Engineering<br>
+                  <b>CGPA: </b>8.01/10.0
+                </p>
+                <ul>
+                  <p>
+                    <b>Relevant Courseworks:</b>
+                  <ul>
+                    <li>Data Structures and Algorithms</li>
+                    <li>Database Management Systems</li>
+                    <li>Operating Systems</li>
+                    <li>Machine Learning</li>
+                  </ul>
+                  </p>
+                </ul>
+              </div>
+            </div>
+          </div>
+          <div class="col s12 m6 l6">
+            <div class="card">
+              <div class="card-content">
+                <p>
+                  <span class="card-title"><a href="https://oxfordcollege.ac.in/" target="_blank" class="teal-text hoverline">Oxford PU College</a></span>
+                </p>
+                <p class="brown-text">Vijayapura, India</p>
+                <p>
+                  <b>Degree: </b>Pre-University Course (PUC)<br>
+                  <b>Percentage: </b>89%
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col s12 m6 l6">
+            <div class="card">
+              <div class="card-content">
+                <p>
+                  <span class="card-title"><a href="#" class="teal-text hoverline">GOVT Adarsh Vidyalaya</a></span>
+                </p>
+                <p class="brown-text">Vijayapura, India</p>
+                <p>
+                  <b>Degree: </b>10th Standard<br>
+                  <b>Percentage: </b>88%
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seventh Section: Certifications and Achievements -->
+    <section id="certifications" class="section scrollspy">
+      <h3 class="page-title white-text teal">Certifications and Achievements</h3>
+      <div class="container">
+        <div class="row">
+          <div class="col s12 m6 l6">
+            <div class="card">
+              <div class="card-image">
+                <a href="https://www.udemy.com/certificate/UC-06e8d79e-393e-4e08-8af9-64c49e7b1a02/" target="_blank">
+                  <img src="assets\img\images (1).png" alt="Java Programming by Udemy" class="responsive-img activator" style="height: 200px; object-fit: cover;" />
+                </a>
+              </div>
+              <div class="card-content">
+                <span class="card-title activator teal-text hoverline">Java Programming by Udemy</span>
+                <p class="brown-text">Issued: 2024 | Udemy</p>
+                <p>Completed comprehensive Java programming course covering core concepts, OOP, and advanced topics. Click the image above to view the course and certificate.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col s12 m6 l6">
+            <div class="card">
+              <div class="card-image">
+                <a href="https://courses.cognitiveclass.ai/certificates/832a2dbb242141c5acab56850207bd7c" target="_blank">
+                  <img src="assets\img\download (3).png" alt="SQL by IBM" class="responsive-img activator" style="height: 200px; object-fit: cover;" />
+                </a>
+              </div>
+              <div class="card-content">
+                <span class="card-title activator teal-text hoverline">SQL by IBM</span>
+                <p class="brown-text">Issued: 2024 | Coursera</p>
+                <p>Mastered SQL fundamentals, query optimization, and database management through IBM's professional certificate program. Click the image above to view the certificate.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col s12 m6 l6">
+            <div class="card">
+              <div class="card-image">
+                <a href="https://www.guvi.in/share-certificate/475UtK560n1LZ9750j" target="_blank">
+                  <img src="assets\img\download (4).png" alt="Python by GUVI" class="responsive-img activator" style="height: 200px; object-fit: cover;" />
+                </a>
+              </div>
+              <div class="card-content">
+                <span class="card-title activator teal-text hoverline">Python for Beginners by GUVI</span>
+                <p class="brown-text">Issued: 2024 | GUVI with IIT Madras Certification</p>
+                <p>Acquired foundational Python programming skills with hands-on projects and earned IIT Madras certification. Click the image above to view the course and certificate.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col s12 m6 l6">
+             <div class="card">
+              <div class="card-image">
+                <a href="https://bldeacet.ac.in/techfest-2023" target="_blank">
+                  <img src="assets\img\WhatsApp Image 2025-10-19 at 12.25.14 AM.jpeg" alt="Hackathon Winner – TechFest 2023" class="responsive-img activator" style="height: 200px; object-fit: cover;" />
+                </a>
+              </div>
+              <div class="card-content">
+                <span class="card-title activator teal-text hoverline">Hackathon Winner – TechFest 2023</span>
+                <p class="brown-text">BLDE Engineering College, Vijayapura, India</p>
+                <p>Won first place in Open Day Project Demo by developing a real-time crop monitoring system using Flask and IoT sensors. Click the image above to view the event details.</p>
+              </div>
+            </div>
+          </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Eighth Section: Contact -->
+    <section id="contact" class="section scrollspy full-height">
+      <h3 class="page-title white-text teal">Contact</h3>
+      <div class="container">
+        <p>
+          <a aria-label="Call Prajwal" data-position="top" data-tooltip="Call Prajwal"
+            class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i class="fa fa-phone"></i><a
+              aria-label="Call Prajwal">+919606397090</a></a>
+        </p>
+        <p>
+          <a aria-label="Email Prajwal" href="mailto:diggaviprajwal49@gmail.com" target="_blank" data-position="top"
+            data-tooltip="Email Prajwal" class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i
+              class="fa fa-envelope"></i><a aria-label="Email Prajwal" href="mailto:diggaviprajwal49@gmail.com"
+              class="hoverline">diggaviprajwal49@gmail.com</a></a>
+        </p>
+        <p>
+          <a aria-label="View Prajwal on GitHub" href="http://github.com/prajwaldiggavi" target="_blank"
+            data-position="top" data-tooltip="View Prajwal on GitHub"
+            class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i class="fa fa-github"></i><a
+              aria-label="Prajwal on Github" href="http://github.com/prajwaldiggavi" class="hoverline"
+              target="_blank">github.com/prajwaldiggavi</a></a>
+        </p>
+        <p>
+          <a aria-label="View Prajwal on LinkedIn" href="http://linkedin.com/in/prajwald49" target="_blank"
+            data-position="top" data-tooltip="View Prajwal on LinkedIn"
+            class="btn-floating btn-large waves-effect waves-light blue-grey tooltipped"><i
+              class="fa fa-linkedin"></i><a aria-label="Prajwal on LinkedIn" href="http://linkedin.com/in/prajwald49"
+              class="hoverline" target="_blank">linkedin.com/in/prajwald49</a></a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <!-- typed.js -->
+  <script src="assets/vendor/typed.js/typed.min.js"></script>
+  <script type="text/javascript">
+    var typed = new Typed('.typing',{
+      strings: ["Backend Developer", "Machine Learning Enthusiast", "Quick Learner"],
+      loop: true,
+      typeSpeed: 80,
+      backSpeed: 40
+    });
+  </script>
+
+  <!-- jQuery-->
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+
+  <!-- Materialize - Compiled and minified JavaScript-->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/0.95.3/js/materialize.min.js"></script>
+  <script>
+    $(document).ready(function () {
+      $(".scrollspy").scrollSpy();
+      $(".button-collapse").sideNav({
+        menuWidth: 190,
+        edge: "left",
+        closeOnClick: true
+      });
+    });
+  </script>
+</body>
+</html>
